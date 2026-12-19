@@ -68,12 +68,14 @@ As the bunches pass back through the resonator grids they interact with the gap 
 13. Change the repeller voltage and read the power and frequency for each repeller voltage.
 
 ## Observation
+<img width="1411" height="1600" alt="image" src="https://github.com/user-attachments/assets/6d7528da-66d4-456f-a418-9e8e9847799c" />
 
-*(Include your own table relevant to the experiment.)*
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/96118f9b-b5f4-4cf7-996c-42f105be0a75" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0f43741-2f05-44da-a38f-2b4491085e79" />
+
 
 ## Precautions
 
@@ -89,5 +91,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 10. Do not increase the repeller voltage beyond −70 V; it should stay between −70 V and 270 V.
 
 ## Conclusion
+<img width="1599" height="1200" alt="image" src="https://github.com/user-attachments/assets/c90a7089-a6e9-4878-8367-cda7f4a0825d" />
 
-*(Write your own.)*
